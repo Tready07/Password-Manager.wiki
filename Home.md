@@ -1,3 +1,4 @@
 Welcome to the Password-Manager wiki!
 
 # The Password Manager
+The password manager is a program I and Richard, my friend and coworker, developed. The goal of the program is so a user will not have to remember their password for any of their accounts. This is to encourage others and myself to not recycle the same password for every account we use. This is how much more secure websites such as facebook and snapchat get hacked, because we use the same passwords for much less secure websites. The password manager is a client and server architecture so you can access your server via the Internet or just launch it on your local machine. 
