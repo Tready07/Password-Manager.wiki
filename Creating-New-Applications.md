@@ -1,6 +1,6 @@
 # Creating New Applications
 
-![](Images/NewApplicationButton.png)
+[[Images/NewApplicationButton.png]]
 
 Creating a new application is as simple as pressing the button that is circled above! Then filling in the new application form that can be seen below! 
 
