@@ -1,5 +1,6 @@
 # Client
 Users will be mainly interfacing with the client.
+
 ![](Images/PasswordManager.png)
 
 ## Start-Up
