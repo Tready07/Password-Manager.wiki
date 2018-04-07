@@ -1,1 +1,7 @@
 # Creating New Applications
+**INSERT PHOTO HERE**
+Creating new application is as simple as pressing the button that is circled above! Then filling in the new application form that can be seen below! 
+**INSERT PHOTO HERE**
+
+
+Once up press the Submit button you should be able to find your new application in the tree diagram that can be found in the Password Manager window!
