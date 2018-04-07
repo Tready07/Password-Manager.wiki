@@ -3,7 +3,7 @@ Retrieving your password is very simple. Just travel the tree diagram to the acc
 
 **INSERT PHOTO HERE**
 
-Once you have the password you can view it by clicking the view password box or directly copy the password to your clipboard by pressing the Copy button circled below. The other button is the edit password button. To know more about the edit button please see the [Edit Password](https://github.com/Tready07/Password-Manager/wiki/Edit-Password)
+Once you have the password you can view it by clicking the view password box or directly copy the password to your clipboard by pressing the Copy button circled below. The other button is the edit password button. To know more about the edit button please see the [Edit Password](https://github.com/Tready07/Password-Manager/wiki/Edit-Password) page
 
 **INSERT PHOTO HERE**
 
