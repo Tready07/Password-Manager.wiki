@@ -1,6 +1,6 @@
 # Client
 Users will be mainly interfacing with the client.
-![](Images/PasswordManager.png)
+![](Images/NewApplication.png)
 
 ## Start-Up
 On initial start up users will be asked to provide login information as well as a key-file. No worries if you don't have your key-file yet the password manager will generate this for you. If you don't know how the key-file works no worries. Read more on that here! **Remember to not lose your keyfile!** If it's your first time using the program you will need to use the default administrator account who's username is **admin** and password is **Admin** capital letters do matter.
