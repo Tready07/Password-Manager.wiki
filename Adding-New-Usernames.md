@@ -1,5 +1,5 @@
 # Adding Usernames
-Adding a new username to an existing application is a feature that is suppose to make it quicker and easier if you have multiple accounts under the same application. For example, if you have two Facebook accounts. You will want to have the application that you want to add an account under selected like the photo seen below
+Adding a new username to an existing application is a feature that is suppose to make it quicker and easier if you have multiple accounts under the same application. For example, if you have two Amazon accounts. You will want to have the application that you want to add an account under selected like the photo seen below
 
 ![](Images/NewUsernameButton.png)
 
