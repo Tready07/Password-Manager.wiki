@@ -6,4 +6,4 @@ Creating a new application is as simple as pressing the button that is circled a
 
 ![](Images/NewApplication.png)
 
-Once up press the Submit button you should be able to find your new application in the tree diagram that can be found in the Password Manager window!
+Once you press the Submit button you should be able to find your new application in the tree diagram that can be found in the Password Manager window!
